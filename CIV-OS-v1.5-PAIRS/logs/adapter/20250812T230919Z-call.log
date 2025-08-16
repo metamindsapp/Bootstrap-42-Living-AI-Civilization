@@ -1,0 +1,11 @@
+=== CLAUDE CALL ===
+utc: 2025-08-12T23:09:22Z
+bin: claude
+model: sonnet
+timeout_s: 90
+max_turns: 3
+extra: 
+prompt_len: 2835
+invoke: timeout 90s claude -p --model sonnet --output-format text --max-turns 3 --dangerously-skip-permissions "<PROMPT>"
+rc: 0
+stdout_bytes: 849

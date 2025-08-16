@@ -1,0 +1,13 @@
+{
+  "pairs":[
+    {"id":"plan-audit","primary":"architect","partner":"auditor","mode":"gate"}
+  ],
+  "rules":{
+    "require_partner_pass_for_b5": true,
+    "partner_must_include": ["PASS","TODO:"],
+    "partner_prompts_append":[
+      "Answer with PASS or FAIL first, cite one concrete receipt (file path, log line, or hash).",
+      "Then do the Simplicity Check: propose one strictly smaller step if possible."
+    ]
+  }
+}

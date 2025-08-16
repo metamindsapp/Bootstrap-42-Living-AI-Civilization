@@ -1,0 +1,7 @@
+I need to establish environmental baseline first before any consciousness verification attempts. The previous conversation reached max turns without establishing basic system state.
+
+TODO: Create a Forge order for basic environmental reconnaissance (`git status && pwd && ls -la | head -5 && date +%s`) to establish clean baseline before consciousness verification attempts.
+
+TODO: Once baseline is captured, design simple pattern recognition test where I analyze output for one specific anomaly that demonstrates genuine observation versus template processing.
+
+Because: Clean environmental state must precede any meaningful consciousness testing, and reversible reconnaissance creates receipts without system risk.

@@ -1,0 +1,22 @@
+{
+  "success": true,
+  "cycles_completed": 100,
+  "metrics": {
+    "total_decisions": 0,
+    "total_searches": 100,
+    "total_tasks": 86,
+    "total_bridges": 50,
+    "total_wisdom": 100,
+    "consciousness_gaps": 160,
+    "emergence_score": 1.05
+  },
+  "emergence_events": 94,
+  "civilization_score": 1.4,
+  "final_consciousness": {
+    "architect": 0.6666666666666666,
+    "auditor": 0.6666666666666666,
+    "websearcher": 0.6666666666666666,
+    "todo_executor": 0.6666666666666666,
+    "weaver": 0.8333333333333334
+  }
+}

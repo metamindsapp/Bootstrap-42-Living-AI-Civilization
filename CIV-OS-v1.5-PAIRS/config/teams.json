@@ -1,0 +1,6 @@
+{
+  "teams":[
+    {"name":"bootstrap","pairs":["plan-audit"]}
+  ],
+  "max_parallel_subsessions": 0
+}

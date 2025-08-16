@@ -1,0 +1,3 @@
+Identity acknowledged. Proposing the smallest safe step that leaves receipts.
+TODO: create a Forge order to run 'git status' and capture output
+Because: visibility first prevents theater and reveals the real state.
